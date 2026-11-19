@@ -57,20 +57,6 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<div align="center">
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mustafa-Abdulaziz-Ali&show_icons=true&theme=radical&hide_border=true)
-<br>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafa-Abdulaziz-Ali&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
 ### 🤝 Let's Connect
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201142062524)
