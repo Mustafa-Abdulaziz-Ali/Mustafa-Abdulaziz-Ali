@@ -17,7 +17,7 @@
 - 👀 **Passionate about:** Web Design, Software Development, and UI/UX.
 - 🌱 **Currently learning:** DevOps & Cloud Architecture to build scalable applications.
 - 💞️ **Looking to collaborate on:** Innovative software projects and creating a unique career path.
-- 🏢 **Company:** Founder of **Mustafa Tech © 2026**.
+- 🏢 **Company:** Founder of **Mustafa Tech © 2027**.
 - ⚡ **Fun fact:** I love turning complex problems into simple, beautiful designs.
 
 ---
