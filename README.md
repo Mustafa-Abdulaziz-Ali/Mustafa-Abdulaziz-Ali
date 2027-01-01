@@ -65,6 +65,6 @@
 
 <br>
 
-*All rights reserved to **Mustafa Tech © 2026***
+*All rights reserved to **Mustafa Tech © 2027***
 
 </div>
